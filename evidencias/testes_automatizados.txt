@@ -1,0 +1,10 @@
+test_conservacao_dos_eventos (test_simulacao.TesteControles.test_conservacao_dos_eventos) ... ok
+test_falhas_da_mesma_conta_nao_acionam_correlacao (test_simulacao.TesteControles.test_falhas_da_mesma_conta_nao_acionam_correlacao) ... ok
+test_mfa_aceita_segundo_fator_valido (test_simulacao.TesteControles.test_mfa_aceita_segundo_fator_valido) ... ok
+test_mfa_bloqueia_acesso_sem_segundo_fator (test_simulacao.TesteControles.test_mfa_bloqueia_acesso_sem_segundo_fator) ... ok
+test_resultados_dos_seis_cenarios (test_simulacao.TesteControles.test_resultados_dos_seis_cenarios) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK

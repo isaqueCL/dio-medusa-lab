@@ -1,0 +1,6 @@
+lab-ftp
+lab-web
+lab-smb-01
+lab-smb-02
+lab-smb-03
+lab-smb-04

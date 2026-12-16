@@ -1,0 +1,8 @@
+RELATORIO DIDATICO - simulacao offline, dados sinteticos
+Cenario | Politica | Permitidas | Falhas | Bloqueadas | Sucessos | Alertas
+FTP | Sem limite | 5 | 4 | 0 | 1 | 0
+FTP | Limite por conta | 3 | 3 | 2 | 0 | 0
+Web | Sem limite | 5 | 4 | 0 | 1 | 0
+Web | Limite por conta + MFA | 3 | 3 | 2 | 0 | 0
+SMB | Limite so por conta | 4 | 3 | 0 | 1 | 0
+SMB | Correlacao entre contas | 3 | 3 | 1 | 0 | 1

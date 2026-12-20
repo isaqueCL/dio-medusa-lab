@@ -140,3 +140,13 @@ Este estudo demonstra que a proteção da autenticação depende de mais do que 
 - [DVWA — repositório oficial](https://github.com/digininja/DVWA)
 - [MITRE ATT&CK — Password Spraying (T1110.003)](https://attack.mitre.org/techniques/T1110/003/)
 - [OWASP — Authentication Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Authentication_Cheat_Sheet.html)
+
+
+---
+
+## Projeto adicional: DIO Agent — Segurança Cibernética
+
+Especialização do DIO Agent com uma skill de análise de vulnerabilidades, base de conhecimento de AppSec, persona de segurança defensiva e laboratório local de SQL Injection com correção por consultas parametrizadas.
+
+**[Acessar a pasta do projeto](dio-agent-security-specialization/README.md)**
+

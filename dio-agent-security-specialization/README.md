@@ -20,6 +20,14 @@ A ideia é transformar o agente em um mentor que **pergunta antes de agir**, ent
 
 As skills e arquivos-base existentes do DIO Agent foram preservados. Consulte a origem em https://github.com/digitalinnovationone/dio-agent.
 
+
+
+## Skill adicionada
+
+| Skill | Quando usar | Arquivo |
+|---|---|---|
+| vulnerability-analysis | Quando for revisar código, aplicação, serviço ou configuração e avaliar uma vulnerabilidade com autorização | [SKILL.md](skills/vulnerability-analysis/SKILL.md) |
+
 ## Como a especialização funciona
 
 A skill segue este processo:
